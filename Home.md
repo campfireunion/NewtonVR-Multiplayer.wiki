@@ -1,4 +1,4 @@
-This fork extends [NewtonVR](https://github.com/TomorrowTodayLabs/NewtonVR) with additional functionality for creating multiplayer experiences and for recording motion and interaction data and playing it back via virtual hands.
+This fork extends [NewtonVR](https://github.com/TomorrowTodayLabs/NewtonVR) with additional functionality for creating multiplayer experiences and for recording motion and interaction data and playing it back via virtual hands. There is a [pull request](https://github.com/TomorrowTodayLabs/NewtonVR/pull/114) in the main project for these changes, but in the meantime these will be maintained and documented here.
 
 ## New events
 
