@@ -25,3 +25,7 @@ Adding interactions works like this:
 
 1. Listen for the `OnBeginInteraction`, `OnEndInteraction`, `OnBeginUseInteraction`, and `OnEndUseInteraction` events and transmit those to the remote players (including the hand and the name of the object being interacted with).
 2. On the receiving end, feed these events to `NVRVirtualHand`'s `Hold(objectId)`, `Release()`, `Use()`, and `EndUse()` methods.
+
+NVRSnappingInteractableItem
+
+Use this in place of `NVRInteractableItem` to create objects that can snap to the nearest meters and degrees. Use the index finger trigger to enable/disable snapping.
