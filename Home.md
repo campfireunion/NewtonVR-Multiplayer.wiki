@@ -4,15 +4,15 @@ This fork extends [NewtonVR](https://github.com/TomorrowTodayLabs/NewtonVR) with
 
 We've added `OnBeginUseInteraction` and `OnEndUseInteraction` events to the `NVRHand` component so we can capture not just the beginning and end of an interaction (picking up or controlling an object), but also using it (for example, pressing the trigger on a gun object).
 
-## NVRHandedInteractableItem - Separate right and left-handed interaction points
+## Separate right and left-handed interaction points
 
 We've added an `NVRHandedInteractableItem` component that allows you to assign per-hand interaction points. An example use was ensuring a walkie-talkie is rotated correctly to how you'd naturally hold one for both hands.
 
-## NVRSnappingInteractableItem - Snapping objects to a grid
+## Snapping objects to a grid and limited rotations
 
-Use this in place of `NVRInteractableItem` to create objects that can snap to the nearest meters and degrees. Use the index finger trigger to enable/disable snapping.
+Use `NVRSnappingInteractableItem` in place of `NVRInteractableItem` to create objects that can snap to the nearest meters and degrees. Use the index finger trigger to enable/disable snapping.
 
-## NVRVirtualHand - Virtual hands for multiplayer and playback of interactions
+## Virtual hands for multiplayer and playback of interactions
 
 `NVRVirtualHand` extends `NVRHand` to add public methods for controlling the hand programmatically. To create remote players, create an object structure like this in your scene:
 
