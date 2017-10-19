@@ -10,7 +10,7 @@ We've added an `NVRHandedInteractableItem` component that allows you to assign p
 
 ## Snapping objects to a grid and limited rotations
 
-Use `NVRSnappingInteractableItem` in place of `NVRInteractableItem` to create objects that can snap to the nearest meters and degrees. Use the index finger trigger to enable/disable snapping.
+Use `NVRInteractableItemSnappable` in place of `NVRInteractableItem` to create objects that can snap to the nearest meters and degrees. Use the index finger trigger to enable/disable snapping.
 
 ## Virtual hands for multiplayer and playback of interactions
 
